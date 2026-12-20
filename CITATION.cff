@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software or its Lean 4 formalization, please cite it as below."
+type: software
+title: "cg-triage-abac: Reference Implementation and Lean 4 Mechanization for Certificate-Guided Triage of Denied Requests in Incremental ABAC Policy Mining"
+abstract: >-
+  Reference Python implementation and Lean 4 (v4.36.0) formal mechanization
+  (368 kernel-checked theorems, lemmas, and route vectors with zero sorry)
+  accompanying the paper "A Method for Certificate-Guided Triage of Denied
+  Requests in Incremental ABAC Policy Mining".
+authors:
+  - given-names: Duc-Hieu
+    family-names: Nguyen
+    affiliation: "Department of Information Technology, Academy of Cryptography Techniques, Hanoi, Vietnam"
+  - given-names: Ba-Sang
+    family-names: Nguyen
+    affiliation: "Department of Information Technology, Academy of Cryptography Techniques, Hanoi, Vietnam"
+  - given-names: Phuong-Nhung
+    family-names: Vo
+    affiliation: "Department of Information Technology, Academy of Cryptography Techniques, Hanoi, Vietnam"
+  - given-names: Van-Hiep
+    family-names: Phan
+    affiliation: "Department of Information Technology, Academy of Cryptography Techniques, Hanoi, Vietnam"
+  - given-names: Van-Phuc
+    family-names: Nguyen
+    affiliation: "Department of Information Technology, Academy of Cryptography Techniques, Hanoi, Vietnam"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/basangnguyen12-tech/cg-triage-abac"
+keywords:
+  - attribute-based access control
+  - policy mining
+  - denied requests
+  - triage
+  - cut certificates
+  - bitemporal data
+  - adversarial requests
+  - Lean 4

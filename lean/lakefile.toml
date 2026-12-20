@@ -1,0 +1,6 @@
+name = "cgtriage"
+version = "0.1.0"
+defaultTargets = ["CGTriage"]
+
+[[lean_lib]]
+name = "CGTriage"

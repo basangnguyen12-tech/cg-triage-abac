@@ -1,0 +1,40 @@
+{
+  "title": "cg-triage-abac: Reference Implementation and Lean 4 Mechanization for Certificate-Guided Triage of Denied Requests in Incremental ABAC Policy Mining",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "description": "Reference Python implementation and Lean 4 (v4.36.0) formal mechanization (98 theorems and lemmas plus 270 kernel-checked route test vectors, 368 statements in total with zero sorry) for Certificate-Guided Triage (CG-Triage) and CG+ in incremental attribute-based access control (ABAC) policy mining.",
+  "creators": [
+    {
+      "name": "Nguyen, Duc-Hieu",
+      "affiliation": "Department of Information Technology, Academy of Cryptography Techniques, Hanoi, Vietnam"
+    },
+    {
+      "name": "Nguyen, Ba-Sang",
+      "affiliation": "Department of Information Technology, Academy of Cryptography Techniques, Hanoi, Vietnam"
+    },
+    {
+      "name": "Vo, Phuong-Nhung",
+      "affiliation": "Department of Information Technology, Academy of Cryptography Techniques, Hanoi, Vietnam"
+    },
+    {
+      "name": "Phan, Van-Hiep",
+      "affiliation": "Department of Information Technology, Academy of Cryptography Techniques, Hanoi, Vietnam"
+    },
+    {
+      "name": "Nguyen, Van-Phuc",
+      "affiliation": "Department of Information Technology, Academy of Cryptography Techniques, Hanoi, Vietnam"
+    }
+  ],
+  "keywords": [
+    "attribute-based access control",
+    "policy mining",
+    "denied requests",
+    "triage",
+    "cut certificates",
+    "bitemporal data",
+    "adversarial requests",
+    "Lean 4"
+  ]
+}

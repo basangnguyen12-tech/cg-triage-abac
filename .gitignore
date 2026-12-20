@@ -1,0 +1,17 @@
+# Lean 4 build artifacts
+lean/.lake/
+.lake/
+
+# Python caches & working outputs
+__pycache__/
+*.py[cod]
+work/
+results/
+*.part
+*.tmp
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
